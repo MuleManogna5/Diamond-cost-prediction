@@ -56,17 +56,20 @@ Accurately predicting diamond prices is challenging due to multiple influencing 
 ---
 
 ###  Sample Terminal Run
-Enter diamond details:
-Carat: 2
-Cut (Fair/Good/Very Good/Premium/Ideal): Good
-Color (D-J): F
-Clarity (I1, SI2, SI1, VS2, VS1, VVS2, VVS1, IF): si2
-Depth: 3
-Table: 4
-X (mm): 2
-Y (mm): 2
-Z (mm): 2
-Predicted Price: $5480.98 (~₹454,921.16)
+
+    ```text
+    Enter diamond details:
+    Carat: 2
+    Cut (Fair/Good/Very Good/Premium/Ideal): Good
+    Color (D–J): F
+    Clarity (I1, SI2, SI1, VS2, VS1, VVS2, VVS1, IF): SI2
+    Depth: 3
+    Table: 4
+    X (mm): 2
+    Y (mm): 2
+    Z (mm): 2
+
+    Predicted Price: $5480.98 (~₹4,54,921.16)
 
 (Note: these values are sample; actual output depends on your model implementation.)
 
