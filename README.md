@@ -93,7 +93,9 @@ Accurately predicting diamond prices is challenging due to multiple influencing 
 
 ###  Author
 
-Manogna Reddy
-B.Tech Student
-GitHub: https://github.com/MuleManogna5
-Email: manognareddymule@gmail.com
+**Manogna M**  
+B.Tech Student  
+
+- GitHub: https://github.com/MuleManogna5  
+- Email: manognareddymule@gmail.com
+
